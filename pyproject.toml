@@ -1,5 +1,5 @@
 [project]
-name = "vectara-mcp"
+name = "iflow-mcp_vectara_vectara-mcp"
 version = "0.2.1"
 description = "A Model Context Protocol (MCP) server that provides tools from Vectara"
 readme = "README.md"
@@ -13,6 +13,9 @@ dependencies = [
     "tenacity>=8.0.0",
     "python-dotenv>=1.0.0",
 ]
+
+[project.scripts]
+vectara-mcp = "vectara_mcp:main"
 
 [project.optional-dependencies]
 test = [
